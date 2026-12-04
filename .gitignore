@@ -1,0 +1,19 @@
+node_modules/
+.npm-cache/
+.pdf-work/
+docs/.vitepress/cache/
+docs/.vitepress/dist/
+docs/public/sources/
+__pycache__/
+docs/lectures/
+
+# Local course materials outside the published site
+/source_course/
+/图解/
+/docs/attention/
+/docs/gradients/
+/docs/language-models/
+/docs/networks/
+/docs/sequence-models/
+/docs/transformer/
+/docs/review/practice.md

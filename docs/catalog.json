@@ -1,0 +1,49 @@
+{
+  "sources": {
+    "l02": {
+      "lecture": 2,
+      "title": "Lecture 02 · 词向量",
+      "file": "CS224N_2026_L02_Word_Vectors_完整精讲.md"
+    },
+    "l03": {
+      "lecture": 3,
+      "title": "Lecture 03 · 神经网络基础",
+      "file": "CS224N_2026_Lecture03_Neural_Networks_精讲.md"
+    },
+    "l04": {
+      "lecture": 4,
+      "title": "Lecture 04 · 语言模型与 RNN",
+      "file": "CS224N_2026_Lecture04_RNNLM_精讲.md"
+    },
+    "l05": {
+      "lecture": 5,
+      "title": "Lecture 05 · 注意力与 Transformer",
+      "file": "CS224N_Lecture05_精讲.md"
+    },
+    "l06": {
+      "lecture": 6,
+      "title": "Lecture 06 · Final Project",
+      "file": "CS224N_2026_Lecture06_Final_Project.md"
+    },
+    "l07": {
+      "lecture": 7,
+      "title": "Lecture 07 · Pretraining",
+      "file": "CS224N_2026_Lecture07_Pretraining_精讲.md"
+    },
+    "l08": {
+      "lecture": 8,
+      "title": "Lecture 08 · Posttraining",
+      "file": "CS224N_Lecture08_Posttraining_精讲.md"
+    },
+    "l09": {
+      "lecture": 9,
+      "title": "Lecture 09 · Efficient-Adaptation",
+      "file": "CS224N-2026-Lecture09-Efficient-Adaptation.md"
+    },
+    "l010": {
+      "lecture": 10,
+      "title": "Lecture 10 · RAG-and-Language-Agents",
+      "file": "CS224N-2026-Lecture10-RAG-and-Language-Agents-精讲.md"
+    }
+  }
+}

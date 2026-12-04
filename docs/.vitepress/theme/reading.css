@@ -1,0 +1,59 @@
+:root {
+  --vp-c-brand-1: #205c50;
+  --vp-c-brand-2: #277467;
+  --vp-c-brand-3: #246758;
+  --vp-c-brand-soft: rgba(37, 114, 98, .13);
+  --vp-c-bg-alt: #f7f8f7;
+  --vp-nav-height: 62px;
+  --vp-font-family-base: system-ui, "Microsoft YaHei UI", "PingFang SC", sans-serif;
+}
+
+.dark {
+  --vp-c-brand-1: #87d2be;
+  --vp-c-brand-2: #66b7a5;
+  --vp-c-brand-3: #368c7a;
+  --vp-c-brand-soft: rgba(104, 192, 171, .16);
+  --vp-c-bg-alt: #171d1d;
+}
+
+.VPSidebarItem.level-1 .text, .VPDocAsideOutline .outline-link {
+  font-size: .875rem;
+}
+
+.vp-doc {
+  font-size: 1rem;
+  overflow-wrap: anywhere;
+}
+
+.vp-doc p, .vp-doc li {
+  line-height: 1.83;
+}
+
+.vp-doc h1 { letter-spacing: -.025em; }
+.vp-doc h2 { margin-top: 2.6rem; }
+.vp-doc table, .vp-doc mjx-container[display="true"] {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.vp-doc img {
+  max-width: 100%;
+  height: auto;
+}
+
+.dark .vp-doc img[src*="/lecture03/"] {
+  background: #fff;
+  border-radius: 6px;
+}
+
+.vp-doc .route-note {
+  color: var(--vp-c-text-2);
+  font-size: 1.1rem;
+  max-width: 42rem;
+}
+
+@media (min-width: 960px) {
+  :root { --vp-sidebar-width: 336px; }
+
+  .VPDoc .content-container { max-width: 730px; }
+}
