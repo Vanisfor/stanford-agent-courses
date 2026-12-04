@@ -1,5 +1,7 @@
 # CS224N 知识库
 
+https://vanisfor.github.io/stanford-agent-courses/
+
 按 Lecture 编排的中文精讲学习网站。站点源码在 `docs/`，完整结构见[知识目录与信息架构](./知识目录与信息架构.md)。从 `docs/index.md` 进入讲次目录。
 
 ## 本地运行
